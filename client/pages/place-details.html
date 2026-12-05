@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Place Details | HiddenGems Pune</title>
+
+    <link rel="stylesheet" href="../css/place-details.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+
+        <a href="../index.html" class="logo">
+            Hidden<span>Gems</span>
+        </a>
+
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="explore.html">Explore Places</a>
+            <a href="map.html">Map</a>
+            <a href="chatbot.html">Chatbot</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- Loading Message -->
+        <div id="loading" class="message">
+            Loading destination information...
+        </div>
+
+        <!-- Error Message -->
+        <div id="errorMessage" class="message error" hidden></div>
+
+        <!-- Place Details -->
+        <div id="placeDetails" hidden>
+
+            <!-- Place Header and Image -->
+            <section class="hero">
+
+                <img
+                    id="placeImage"
+                    src="../assets/images/places/default-place.jpg"
+                    alt="Destination image"
+                >
+
+                <div class="hero-overlay"></div>
+
+                <div class="hero-content">
+
+                    <span id="placeCategory" class="category"></span>
+
+                    <h1 id="placeName"></h1>
+
+                    <p id="placeLocation"></p>
+
+                </div>
+
+            </section>
+
+            <div class="content-container">
+
+                <!-- About This Place -->
+                <section class="info-card">
+
+                    <span class="section-label">
+                        DISCOVER THE DESTINATION
+                    </span>
+
+                    <h2>About This Place</h2>
+
+                    <p id="placeDescription"></p>
+
+                </section>
+
+                <!-- History -->
+                <section class="info-card history-card">
+
+                    <span class="section-label">
+                        PAST AND HERITAGE
+                    </span>
+
+                    <h2>History of This Place</h2>
+
+                    <h3>Historical Background</h3>
+                    <p id="placeHistory"></p>
+
+                    <h3>Important Historical Events</h3>
+                    <p id="historicalEvents"></p>
+
+                    <h3>Historical Significance</h3>
+                    <p id="historicalSignificance"></p>
+
+                </section>
+
+                <!-- Visitor Information -->
+                <section class="info-card">
+
+                    <span class="section-label">
+                        PLAN YOUR VISIT
+                    </span>
+
+                    <h2>Visitor Information</h2>
+
+                    <div class="details-grid">
+
+                        <div class="detail-item">
+                            <span class="detail-icon">🌤️</span>
+                            <div>
+                                <h3>Best Time to Visit</h3>
+                                <p id="bestTime"></p>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <span class="detail-icon">🎟️</span>
+                            <div>
+                                <h3>Entry Fee</h3>
+                                <p id="entryFee"></p>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <span class="detail-icon">🕘</span>
+                            <div>
+                                <h3>Opening Hours</h3>
+                                <p id="openingHours"></p>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <span class="detail-icon">🕕</span>
+                            <div>
+                                <h3>Closing Hours</h3>
+                                <p id="closingHours"></p>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <span class="detail-icon">⏳</span>
+                            <div>
+                                <h3>Visiting Duration</h3>
+                                <p id="visitingDuration"></p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- How to Reach -->
+                <section class="info-card">
+
+                    <span class="section-label">
+                        TRAVEL GUIDE
+                    </span>
+
+                    <h2>How to Reach</h2>
+
+                    <p id="howToReach"></p>
+
+                </section>
+
+                <!-- Travel Tips -->
+                <section class="info-card">
+
+                    <span class="section-label">
+                        BE PREPARED
+                    </span>
+
+                    <h2>Travel Tips</h2>
+
+                    <p id="travelTips"></p>
+
+                </section>
+
+                <!-- Important Facts -->
+                <section class="info-card facts-card">
+
+                    <span class="section-label">
+                        DID YOU KNOW?
+                    </span>
+
+                    <h2>Important Facts</h2>
+
+                    <p id="importantFacts"></p>
+
+                </section>
+
+                <!-- Back Button -->
+                <a href="explore.html" class="back-btn">
+                    ← Back to Explore Places
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 HiddenGems Pune.
+            Discover the unexplored beauty of Pune.
+        </p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../js/language.js"></script>
+    <script src="../js/place-details.js" defer></script>
+
+</body>
+</html>

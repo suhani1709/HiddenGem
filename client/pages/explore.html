@@ -1,0 +1,468 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Places | HiddenGems Pune</title>
+
+    <link rel="stylesheet" href="../css/explore.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         NAVIGATION BAR
+    ====================================== -->
+
+    <header class="navbar">
+
+        <a href="../index.html" class="logo">
+    <img src="../assets/images/logo.png" alt="HiddenGems Logo">
+    <span>Hidden<span class="gem-text">Gems</span></span>
+</a>
+
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="explore.html" class="active">Explore Places</a>
+            <a href="map.html">Map</a>
+            <a href="chatbot.html">Chatbot</a>
+            <a href="about.html">About Us</a>
+        </nav>
+
+    </header>
+
+
+    <!-- =====================================
+         HERO SECTION
+    ====================================== -->
+
+    <section class="explore-hero">
+
+        <div class="hero-content">
+
+            <span class="eyebrow">
+                DISCOVER THE BEAUTY OF PUNE
+            </span>
+
+            <h1>
+                Explore <span>Hidden Gems</span>
+            </h1>
+
+            <p>
+                Discover historic forts, peaceful temples, green landscapes
+                and beautiful places around Pune.
+            </p>
+
+            <a href="#explore-section" class="hero-btn">
+                Explore Destinations ↓
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         MAIN EXPLORE SECTION
+    ====================================== -->
+
+    <main class="explore-container" id="explore-section">
+
+
+        <!-- SECTION HEADING -->
+
+        <div class="section-heading">
+
+            <div>
+
+                <span class="eyebrow">
+                    YOUR NEXT ADVENTURE
+                </span>
+
+                <h2>Explore Various Places</h2>
+
+                <p>
+                    Find a destination that matches your interest.
+                </p>
+
+            </div>
+
+            <div class="place-count">
+
+                <strong id="placeCount">0</strong>
+
+                <span>Places to discover</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- =====================================
+             SEARCH SECTION
+        ====================================== -->
+
+        <div class="search-area">
+
+            <div class="search-box">
+
+                <span>⌕</span>
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search forts, temples, lakes, places..."
+                    autocomplete="off"
+                >
+
+                <button id="searchBtn" type="button">
+                    Search
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- =====================================
+             CATEGORY SECTION
+        ====================================== -->
+
+        <div class="category-section">
+
+            <h3>Explore by Category</h3>
+
+            <div class="category-list" id="categoryList">
+
+                <button
+                    class="category-btn active"
+                    type="button"
+                    data-category="All"
+                >
+                    🌍 All Places
+                </button>
+
+                <button
+                    class="category-btn"
+                    type="button"
+                    data-category="Forts"
+                >
+                    🏰 Forts
+                </button>
+
+                <button
+                    class="category-btn"
+                    type="button"
+                    data-category="Waterfalls"
+                >
+                    💧 Waterfalls
+                </button>
+
+                <button
+                    class="category-btn"
+                    type="button"
+                    data-category="Temples"
+                >
+                    🛕 Temples
+                </button>
+
+                <button
+                    class="category-btn"
+                    type="button"
+                    data-category="Nature"
+                >
+                    🌳 Nature
+                </button>
+
+                <button
+                    class="category-btn"
+                    type="button"
+                    data-category="Historical"
+                >
+                    🏛️ Historical
+                </button>
+
+                <button
+                    class="category-btn"
+                    type="button"
+                    data-category="Caves"
+                >
+                    🪨 Caves
+                </button>
+
+                <button
+                    class="category-btn"
+                    type="button"
+                    data-category="Lakes"
+                >
+                    💧 Lakes
+                </button>
+
+                <button
+                    class="category-btn"
+                    type="button"
+                    data-category="Hill Viewpoints"
+                >
+                    ⛰️ Hill Viewpoints
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- =====================================
+             RESULTS AND SORTING
+        ====================================== -->
+
+        <div class="results-heading">
+
+            <div>
+
+                <h3 id="resultsTitle">
+                    All Destinations
+                </h3>
+
+                <p id="resultsSubtitle">
+                    Discover amazing places in and around Pune.
+                </p>
+
+            </div>
+
+            <select id="sortSelect" aria-label="Sort places">
+
+                <option value="default">
+                    Sort: Default
+                </option>
+
+                <option value="az">
+                    Name: A to Z
+                </option>
+
+                <option value="za">
+                    Name: Z to A
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- =====================================
+             LOADING MESSAGE
+        ====================================== -->
+
+        <p id="loadingMessage" class="status-message">
+            Discovering places...
+        </p>
+
+
+        <!-- =====================================
+             PLACES CARDS
+        ====================================== -->
+
+        <div class="places-grid" id="placesContainer">
+
+            <!-- Places will be loaded from MySQL -->
+
+        </div>
+
+
+        <!-- =====================================
+             NO PLACES MESSAGE
+        ====================================== -->
+
+        <div id="noPlacesMessage" class="empty-message" hidden>
+
+            <div>🔎</div>
+
+            <h3>No places found</h3>
+
+            <p>
+                Try another search or select a different category.
+            </p>
+
+            <button id="resetBtn" type="button">
+                Show All Places
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <!-- =====================================
+         PLACE DETAILS POPUP
+    ====================================== -->
+
+    <div class="modal" id="placeModal" hidden>
+
+        <div
+            class="modal-overlay"
+            id="modalOverlay"
+        ></div>
+
+
+        <div class="modal-content">
+
+            <button
+                class="modal-close"
+                id="modalClose"
+                type="button"
+                aria-label="Close"
+            >
+                ×
+            </button>
+
+
+            <!-- MODAL IMAGE -->
+
+            <div class="modal-image" id="modalImage"></div>
+
+
+            <!-- MODAL INFORMATION -->
+
+            <div class="modal-body">
+
+                <span
+                    class="modal-category"
+                    id="modalCategory"
+                ></span>
+
+                <h2 id="modalName"></h2>
+
+                <p
+                    class="modal-location"
+                    id="modalLocation"
+                ></p>
+
+
+                <!-- ABOUT -->
+
+                <div class="modal-section">
+
+                    <h3>About This Place</h3>
+
+                    <p id="modalDescription"></p>
+
+                </div>
+
+
+                <!-- HISTORY -->
+
+                <div class="modal-section">
+
+                    <h3>History and Significance</h3>
+
+                    <p id="modalHistory"></p>
+
+                </div>
+
+
+                <!-- VISITOR INFORMATION -->
+
+                <div class="modal-grid">
+
+                    <div>
+
+                        <strong>Best Time to Visit</strong>
+
+                        <p id="modalBestTime"></p>
+
+                    </div>
+
+                    <div>
+
+                        <strong>Entry Fee</strong>
+
+                        <p id="modalEntryFee"></p>
+
+                    </div>
+
+                    <div>
+
+                        <strong>Opening Hours</strong>
+
+                        <p id="modalDuration"></p>
+
+                    </div>
+
+                    <div>
+
+                        <strong>How to Reach</strong>
+
+                        <p id="modalReach"></p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TRAVEL TIPS -->
+
+                <div class="modal-section">
+
+                    <h3>Travel Tips</h3>
+
+                    <p id="modalTips"></p>
+
+                </div>
+
+
+                <!-- GOOGLE MAPS -->
+
+                <a
+                    id="mapLink"
+                    class="map-btn"
+                    href="#"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    View Location on Google Maps ↗
+                </a>
+
+
+                <!-- FULL DETAILS PAGE -->
+
+                <a
+                    id="fullDetailsLink"
+                    class="map-btn"
+                    href="#"
+                >
+                    View Full Details →
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer>
+
+        <p>
+            © 2026 HiddenGems Pune.
+            Discover the unexplored beauty of Pune.
+        </p>
+
+    </footer>
+
+
+    <!-- =====================================
+         JAVASCRIPT
+    ====================================== -->
+
+    <script src="../js/language.js"></script>
+    <script src="../js/places.js"></script>
+
+</body>
+
+</html>

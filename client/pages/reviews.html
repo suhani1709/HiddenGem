@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reviews | HiddenGems</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/reviews.css">
+
+    <style>
+        .review-form select {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            background: #fff;
+            font-size: 15px;
+            color: #333;
+            cursor: pointer;
+        }
+
+        .review-form select:focus {
+            outline: none;
+            border-color: #26734d;
+        }
+
+        .review-form select option {
+            padding: 10px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+           <a href="../index.html" class="logo">
+    <img src="../assets/images/logo.png" alt="HiddenGems Logo">
+    <span>Hidden<span class="gem-text">Gems</span></span>
+</a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="explore.html">Explore Places</a></li>
+                <li><a href="map.html">Map</a></li>
+                <li><a href="chatbot.html">Chatbot</a></li>
+                <li><a href="reviews.html" class="active">Reviews</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- REVIEW SECTION -->
+    <section class="reviews-section">
+
+        <div class="reviews-heading">
+            <h1>Share Your Experience</h1>
+            <p>Explore Pune and share your experience with HiddenGems.</p>
+        </div>
+
+
+        <!-- REVIEW FORM -->
+        <div class="review-form-container">
+
+            <form id="reviewForm" class="review-form">
+
+                <!-- NAME -->
+                <div class="form-group">
+
+                    <label for="reviewName">Your Name</label>
+
+                    <input
+                        type="text"
+                        id="reviewName"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- DESTINATION DROPDOWN -->
+                <div class="form-group">
+
+                    <label for="reviewDestination">
+                        Select Destination
+                    </label>
+
+                    <select
+                        id="reviewDestination"
+                        name="place_id"
+                        required
+                    >
+
+                        <option value="" selected disabled>
+                            Loading destinations...
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- RATING -->
+                <div class="form-group">
+
+                    <label>Give Your Rating</label>
+
+                    <div id="ratingStars" class="rating-stars">
+
+                        <button type="button" data-rating="1">★</button>
+                        <button type="button" data-rating="2">★</button>
+                        <button type="button" data-rating="3">★</button>
+                        <button type="button" data-rating="4">★</button>
+                        <button type="button" data-rating="5">★</button>
+
+                    </div>
+
+                    <input
+                        type="hidden"
+                        id="reviewRating"
+                        name="rating"
+                        required
+                    >
+
+                    <p id="ratingText">Select your rating</p>
+
+                </div>
+
+
+                <!-- REVIEW -->
+                <div class="form-group">
+
+                    <label for="reviewText">Write Your Review</label>
+
+                    <textarea
+                        id="reviewText"
+                        rows="5"
+                        placeholder="Write your experience about this destination..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <!-- MESSAGE -->
+                <p id="reviewMessage"></p>
+
+
+                <!-- SUBMIT -->
+                <button type="submit" class="submit-review-btn">
+                    Submit Review
+                </button>
+
+            </form>
+
+        </div>
+
+
+        <!-- DISPLAY REVIEWS -->
+        <div class="all-reviews">
+
+            <h2>Visitor Reviews</h2>
+
+            <div id="reviewsContainer">
+
+                <p>Select a destination to see its reviews.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 HiddenGems | Discover the Hidden Beauty of Pune</p>
+    </footer>
+
+
+    <script src="../js/language.js"></script>
+    <script src="../js/reviews.js"></script>
+
+</body>
+</html>

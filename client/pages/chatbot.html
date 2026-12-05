@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HiddenGems | Chatbot</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/chatbot.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+   <a href="../index.html" class="logo">
+    <img src="../assets/images/logo.png" alt="HiddenGems Logo">
+    <span>Hidden<span class="gem-text">Gems</span></span>
+</a>
+
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="explore.html">Explore Places</a>
+            <a href="map.html">Map</a>
+            <a href="chatbot.html" class="active">Chatbot</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="about.html">About Us</a>
+        </nav>
+    </header>
+
+    <main class="chatbot-page">
+        <section class="chatbot-container">
+
+            <div class="chatbot-header">
+                <div class="bot-icon">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+
+                <div>
+                    <h2>HiddenGems Assistant</h2>
+                    <p><span class="online-dot"></span> Online</p>
+                </div>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    Hello! Welcome to HiddenGems. 👋
+                    <br><br>
+                    I can help you discover hidden places in Pune.
+                    Ask me about forts, lakes, temples or nature spots!
+                </div>
+            </div>
+
+            <div class="suggested-questions">
+                <button type="button" onclick="sendSuggestion('Suggest some forts in Pune')">
+                    Forts
+                </button>
+                <button type="button" onclick="sendSuggestion('Suggest lakes in Pune')">
+                    Lakes
+                </button>
+                <button type="button" onclick="sendSuggestion('Suggest nature places in Pune')">
+                    Nature
+                </button>
+            </div>
+
+            <form class="chat-input-area" id="chatForm">
+                <input
+                    type="text"
+                    id="userMessage"
+                    placeholder="Ask me anything about Pune..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" aria-label="Send message">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+
+        </section>
+    </main>
+
+    <script src="../js/language.js"></script>
+    <script src="../js/chatbot.js"></script>
+</body>
+</html>

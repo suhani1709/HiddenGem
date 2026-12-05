@@ -1,0 +1,262 @@
+
+/* ==============================
+   REVIEWS PAGE
+============================== */
+
+.reviews-section {
+    width: 90%;
+    max-width: 1100px;
+    margin: 50px auto;
+}
+
+.reviews-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.reviews-heading h1 {
+    font-size: 36px;
+    color: #245c3a;
+    margin-bottom: 10px;
+}
+
+.reviews-heading p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* ==============================
+   REVIEW FORM
+============================== */
+
+.review-form-container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    margin-bottom: 45px;
+}
+
+.review-form-container h2 {
+    color: #245c3a;
+    margin-bottom: 22px;
+}
+
+.review-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.review-form label {
+    font-weight: 600;
+    color: #333;
+}
+
+.review-form input,
+.review-form select,
+.review-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+    font-family: inherit;
+}
+
+.review-form input:focus,
+.review-form select:focus,
+.review-form textarea:focus {
+    border-color: #287a48;
+    box-shadow: 0 0 4px rgba(40, 122, 72, 0.2);
+}
+
+.review-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* ==============================
+   STAR RATING
+   HTML ID: ratingStars
+   HTML CLASS: rating-stars
+============================== */
+
+.rating-stars {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 8px 0;
+}
+
+.rating-stars button {
+    background: transparent;
+    border: none;
+    color: #ccc;
+    font-size: 36px;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+    transition: color 0.2s, transform 0.2s;
+}
+
+.rating-stars button:hover {
+    transform: scale(1.15);
+}
+
+.rating-stars button.active {
+    color: #f5b301;
+}
+
+#ratingText {
+    color: #666;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* ==============================
+   SUBMIT BUTTON
+============================== */
+
+.submit-review-btn {
+    background: #287a48;
+    color: white;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-review-btn:hover {
+    background: #195b34;
+    transform: translateY(-2px);
+}
+
+.submit-review-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#reviewMessage {
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+/* ==============================
+   REVIEW LIST
+============================== */
+
+.all-reviews {
+    margin-top: 35px;
+}
+
+.all-reviews h2 {
+    color: #245c3a;
+    margin-bottom: 20px;
+}
+
+#reviewsContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.review-card {
+    background: #fff;
+    padding: 22px;
+    border-radius: 10px;
+    border-left: 4px solid #287a48;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.review-card h3 {
+    color: #245c3a;
+    margin-bottom: 10px;
+}
+
+.review-card p {
+    margin-bottom: 10px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.review-card p:nth-child(2) {
+    color: #f5b301;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.review-card small {
+    color: #888;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    background: #164b35;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 50px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+
+    .reviews-section {
+        width: 94%;
+        margin: 30px auto;
+    }
+
+    .reviews-heading h1 {
+        font-size: 28px;
+    }
+
+    .review-form-container {
+        padding: 20px;
+    }
+
+    #reviewsContainer {
+        grid-template-columns: 1fr;
+    }
+
+    .rating-stars button {
+        font-size: 32px;
+    }
+}
+/* Chatbot Page Logo */
+.navbar .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: 800;
+    color: #173c35;
+}
+
+.navbar .logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    display: block;
+}
+
+.navbar .logo .gem-text {
+    color: #d69b43;
+}

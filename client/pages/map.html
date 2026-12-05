@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HiddenGems | Explore Map</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/map.css?v=3">
+    <link rel="stylesheet" href="../vendor/leaflet/leaflet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+       <a href="../index.html" class="logo">
+    <img src="../assets/images/logo.png" alt="HiddenGems Logo">
+    <span>Hidden<span class="gem-text">Gems</span></span>
+</a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="../index.html">Home</a>
+            <a href="explore.html">Explore Places</a>
+            <a href="map.html" class="active">Map</a>
+            <a href="chatbot.html">Chatbot</a>
+            <a href="reviews.html">Reviews</a>
+        </nav>
+    </header>
+
+    <main class="map-page">
+        <section class="map-heading">
+            <h1>Explore Pune on Map</h1>
+            <p>Find hidden places, get directions, and explore Pune.</p>
+        </section>
+
+        <section class="map-layout" aria-label="Map and route controls">
+            <aside class="map-sidebar">
+                <h2><i class="fa-solid fa-route" aria-hidden="true"></i> Plan a route</h2>
+
+                <label for="currentLocation">Your current location or GPS</label>
+                <div class="location-row">
+                    <input id="currentLocation" type="text" placeholder="start live location to detect" autocomplete="street-address">
+                    <button type="button" id="locateMe" class="locate-button" aria-label="Use my current location" title="Use my current location">
+                        <i class="fa-solid fa-location-crosshairs" aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <label for="destination">Destination</label>
+                <input id="destination" type="text" placeholder="For example, Sinhagad Fort" autocomplete="street-address">
+                <button type="button" id="findRoute" class="route-button">
+                    <i class="fa-solid fa-route" aria-hidden="true"></i> Get Directions
+                </button>
+
+                <div class="navigation-buttons">
+                    <button type="button" id="startTracking">
+                        <i class="fa-solid fa-location-crosshairs" aria-hidden="true"></i> Start Live Location
+                    </button>
+                    <button type="button" id="startNavigation">
+                        <i class="fa-solid fa-car" aria-hidden="true"></i> Open Live Directions in Google Maps
+                    </button>
+                    <button type="button" id="stopTracking">
+                        <i class="fa-solid fa-stop" aria-hidden="true"></i> Stop Tracking
+                    </button>
+                </div>
+
+                <p id="statusMessage" class="status-message" role="status" aria-live="polite">Map ready. Start live location to plan a route.</p>
+                <div id="routeSummary" class="route-summary"></div>
+                <div id="directionsList" class="directions-list"></div>
+            </aside>
+
+            <div class="map-container">
+                <div id="map" role="application" aria-label="Map of Pune and nearby destinations"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="../vendor/leaflet/leaflet.js"></script>
+    <script src="../js/language.js"></script>
+    <script src="../js/map.js?v=3"></script>
+</body>
+</html>
+

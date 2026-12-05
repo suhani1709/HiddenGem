@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | HiddenGems</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/auth.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="../index.html" class="logo">HiddenGems</a>
+
+        <div class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="explore.html">Explore Places</a>
+            <a href="map.html">Map</a>
+            <a href="register.html">Register</a>
+        </div>
+    </nav>
+</header>
+
+<main class="auth-container">
+
+    <div class="auth-card">
+
+        <h1>Welcome Back!</h1>
+        <p>Login to your HiddenGems account.</p>
+
+        <form id="loginForm">
+
+            <div class="form-group">
+                <label for="loginEmail">Email Address</label>
+                <input
+                    type="email"
+                    id="loginEmail"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="loginPassword">Password</label>
+                <input
+                    type="password"
+                    id="loginPassword"
+                    name="password"
+                    placeholder="Enter your password"
+                    required
+                >
+            </div>
+
+            <button type="submit" id="loginBtn">
+                Login
+            </button>
+
+            <p id="loginMessage"></p>
+
+        </form>
+
+        <p class="auth-switch">
+            Don't have an account?
+            <a href="register.html">Register here</a>
+        </p>
+
+    </div>
+
+</main>
+
+<script src="../js/language.js"></script>
+<script src="../js/auth.js" defer></script>
+
+</body>
+</html>

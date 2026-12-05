@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | HiddenGems</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/profile.css">
+</head>
+<body>
+
+    <header class="profile-header">
+        <a href="../index.html" class="profile-logo">HiddenGems</a>
+
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="explore.html">Explore Places</a>
+            <a href="map.html">Map</a>
+            <a href="chatbot.html">Chatbot</a>
+            <a href="reviews.html">Reviews</a>
+        </nav>
+    </header>
+
+    <main class="profile-container">
+
+        <h1>My Profile</h1>
+        <p class="profile-subtitle">Manage your personal information</p>
+
+        <section class="profile-card">
+
+            <div class="profile-avatar" id="profileAvatar">U</div>
+
+            <h2 id="displayName">Guest User</h2>
+            <p id="displayEmail">guest@example.com</p>
+
+            <button id="editProfileBtn" class="edit-btn">
+                Edit Profile
+            </button>
+
+        </section>
+
+        <section class="profile-details">
+
+            <h2>Personal Information</h2>
+
+            <div class="detail-item">
+                <span>Full Name</span>
+                <strong id="nameValue">Guest User</strong>
+            </div>
+
+            <div class="detail-item">
+                <span>Email Address</span>
+                <strong id="emailValue">guest@example.com</strong>
+            </div>
+
+            <div class="detail-item">
+                <span>Phone Number</span>
+                <strong id="phoneValue">Not added</strong>
+            </div>
+
+        </section>
+
+        <section class="profile-details">
+            <h2>Account Information</h2>
+
+            <div class="detail-item">
+                <span>Account Type</span>
+                <strong>Registered User</strong>
+            </div>
+
+            <div class="detail-item">
+                <span>Website</span>
+                <strong>HiddenGems</strong>
+            </div>
+        </section>
+
+        <div class="profile-actions">
+            <button id="logoutBtn" class="logout-btn">Logout</button>
+        </div>
+
+    </main>
+
+    <!-- Edit Profile Modal -->
+    <div class="modal" id="editModal" hidden>
+        <div class="modal-content">
+
+            <button type="button" class="close-btn" id="closeModal">
+                &times;
+            </button>
+
+            <h2>Edit Profile</h2>
+
+            <form id="profileForm">
+
+                <label for="nameInput">Full Name</label>
+                <input type="text" id="nameInput" required>
+
+                <label for="emailInput">Email Address</label>
+                <input type="email" id="emailInput" required>
+
+                <label for="phoneInput">Phone Number</label>
+                <input type="tel" id="phoneInput">
+
+                <button type="submit" class="save-btn">
+                    Save Changes
+                </button>
+
+            </form>
+        </div>
+    </div>
+
+    <script src="../js/language.js"></script>
+    <script src="../js/profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HiddenGems | Admin Dashboard</title>
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+<div class="admin-layout">
+
+    <aside class="sidebar">
+        <h2>💎 HiddenGems</h2>
+        <p class="admin-label">ADMIN PANEL</p>
+
+        <nav>
+            <a href="#dashboard" class="active">📊 Dashboard</a>
+            <a href="#places">📍 Manage Places</a>
+            <a href="#reviews">⭐ Reviews</a>
+            <a href="#users">👥 Users</a>
+        </nav>
+
+        <button id="logoutBtn" class="logout-btn">Logout</button>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p>Welcome to HiddenGems administration</p>
+            </div>
+            <div class="admin-profile">👤 Admin</div>
+        </header>
+
+        <section id="dashboard">
+            <h2>Overview</h2>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span>📍</span>
+                    <h3 id="totalPlaces">5</h3>
+                    <p>Total Places</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>👥</span>
+                    <h3 id="totalUsers">0</h3>
+                    <p>Total Users</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>🗂️</span>
+                    <h3 id="totalCategories">5</h3>
+                    <p>Categories</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>⭐</span>
+                    <h3 id="totalReviews">0</h3>
+                    <p>Total Reviews</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="places" class="content-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Manage Destinations</h2>
+                    <p>Add and manage tourist destinations.</p>
+                </div>
+                <button id="addPlaceBtn" class="primary-btn">+ Add New Place</button>
+            </div>
+
+            <input
+                type="text"
+                id="searchPlace"
+                class="search-box"
+                placeholder="Search places..."
+            >
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Place Name</th>
+                            <th>Location</th>
+                            <th>Category</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="placesTable"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="reviews" class="content-section">
+            <h2>Recent Reviews</h2>
+            <p class="section-note">User reviews will appear here after database integration.</p>
+            <div id="reviewsContainer" class="review-placeholder">
+                No reviews available in this demo.
+            </div>
+        </section>
+
+        <section id="users" class="content-section">
+            <h2>User Management</h2>
+            <p class="section-note">Registered user details will appear here after database integration.</p>
+            <div class="review-placeholder">
+                User data is not connected yet.
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<!-- Add/Edit Place Popup -->
+<div id="placeModal" class="modal">
+    <div class="modal-content">
+        <button id="closeModal" class="close-btn">&times;</button>
+        <h2 id="modalTitle">Add New Place</h2>
+
+        <form id="placeForm">
+            <input type="hidden" id="placeId">
+
+            <label for="placeName">Place Name</label>
+            <input type="text" id="placeName" required>
+
+            <label for="placeLocation">Location</label>
+            <input type="text" id="placeLocation" required>
+
+            <label for="placeCategory">Category</label>
+            <select id="placeCategory" required>
+                <option value="">Select Category</option>
+                <option value="Fort">Fort</option>
+                <option value="Waterfall">Waterfall</option>
+                <option value="Temple">Temple</option>
+                <option value="Nature">Nature</option>
+                <option value="Historical">Historical</option>
+            </select>
+
+            <button type="submit" class="primary-btn">Save Place</button>
+        </form>
+    </div>
+</div>
+
+<script src="../js/language.js"></script>
+<script src="../js/admin.js"></script>
+</body>
+</html>
